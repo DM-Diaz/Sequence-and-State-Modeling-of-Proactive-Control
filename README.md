@@ -6,6 +6,7 @@ Repository for Dylan M. Diaz's undergraduate honors thesis titled: "Sequence and
 ```text
 .
 ├── README.md
+├── LICENSE
 ├── Experiment_1/
 │   ├── TCN/
 │   │   └── TCN_PCA_Clustering_Heatmaps (2).ipynb
@@ -13,18 +14,21 @@ Repository for Dylan M. Diaz's undergraduate honors thesis titled: "Sequence and
 │       ├── Process_GazeData.ipynb
 │       └── ML_Gaze_Processing_Script (1).ipynb
 │
-└── Experiment_2/
-    ├── TCN/
-    │   └── Dylan_TCN_PCA_Clustering_Heatmaps_3Condition_Study_Version.ipynb
-    ├── HMM/
-    │   └── HMM_Pipeline_Stage0to12_(1)(1).ipynb
-    ├── Preprocessing/
-    │   ├── process_gaze_unified_v2.ipynb
-    │   └── Earlier_versions/
-    │       ├── Process_GazeData_interpolation_downsampling (1).ipynb
-    │       └── Process_GazeData_interpolation_downsampling_(1)(1).ipynb
-    └── Supplementary_analyses/
-        └── Final_Cluster_Analysis_10Seed (1).ipynb
+├── Experiment_2/
+│   ├── TCN/
+│   │   └── Dylan_TCN_PCA_Clustering_Heatmaps_3Condition_Study_Version.ipynb
+│   ├── HMM/
+│   │   └── HMM_Pipeline_Stage0to12_(1)(1).ipynb
+│   ├── Preprocessing/
+│   │   ├── process_gaze_unified_v2.ipynb
+│   │   └── Earlier_versions/
+│   │       ├── Process_GazeData_interpolation_downsampling (1).ipynb
+│   │       └── Process_GazeData_interpolation_downsampling_(1)(1).ipynb
+│   └── Supplementary_analyses/
+│       └── Final_Cluster_Analysis_10Seed (1).ipynb
+│
+├── Posters/
+└── Talk_Slides/
 ```
 
 ## Data Availability
