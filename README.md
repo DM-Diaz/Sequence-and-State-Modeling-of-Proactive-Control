@@ -1,2 +1,40 @@
 # Sequence-and-State-Modeling-of-Proactive-Control
 Repository for Dylan M. Diaz's undergraduate honors thesis titled: "Sequence and State-Space Modeling of Eye Movements Reveal Distinct Gaze Implementation Strategies of Proactive Cognitive Control"
+
+## Repository Structure
+
+```text
+.
+├── README.md
+├── Experiment_1/
+│   ├── TCN/
+│   │   └── TCN_PCA_Clustering_Heatmaps (2).ipynb
+│   └── Preprocessing/
+│       ├── Process_GazeData.ipynb
+│       └── ML_Gaze_Processing_Script (1).ipynb
+│
+└── Experiment_2/
+    ├── TCN/
+    │   └── Dylan_TCN_PCA_Clustering_Heatmaps_3Condition_Study_Version.ipynb
+    ├── HMM/
+    │   └── HMM_Pipeline_Stage0to12_(1)(1).ipynb
+    ├── Preprocessing/
+    │   ├── process_gaze_unified_v2.ipynb
+    │   └── Earlier_versions/
+    │       ├── Process_GazeData_interpolation_downsampling (1).ipynb
+    │       └── Process_GazeData_interpolation_downsampling_(1)(1).ipynb
+    └── Supplementary_analyses/
+        └── Final_Cluster_Analysis_10Seed (1).ipynb
+```
+
+## Data Availability
+
+The datasets used in this repository are associated with Reimer et al. (2025) and Reimer et al. (in press). Readers interested in accessing the original eye-tracking and behavioral datasets should refer to the data availability statements and associated Open Science Framework (OSF) repositories of these publications.
+
+**Note:** OSF is currently undergoing a migration to new server infrastructure. Access to certain datasets and supplementary materials may be temporarily affected.
+
+## References
+
+Reimer, J. F., Rosales, K. P., Sierra, A., Mobly, K., & Rivera, A. (2025). Ocular measures of controlled processing: Examining the use of proactive cognitive control in the AX-CPT. *Memory & Cognition, 54*(1), 169–199. https://doi.org/10.3758/s13421-025-01744-7
+
+Reimer, J. F., Diaz, D. M., Bhatt, V. A., Martinez, J., Jin, J. K., & Rosales, K. P. (in press). Self-supervised temporal convolutional network modeling of eye gaze reveals implementation strategies in proactive cognitive control. In *Proceedings of the IEEE International Conference on Cognitive Machine Intelligence (CogMI)*. IEEE.
