@@ -35,6 +35,8 @@ The datasets used in this repository are associated with Reimer et al. (2025) an
 
 ## References
 
+Diaz, D. M. (2026). Sequence and state-space modeling of eye movements reveal distinct gaze implementation strategies of proactive cognitive control [Undergraduate honors thesis, California State University, San Bernardino].
+
 Reimer, J. F., Rosales, K. P., Sierra, A., Mobly, K., & Rivera, A. (2025). Ocular measures of controlled processing: Examining the use of proactive cognitive control in the AX-CPT. *Memory & Cognition, 54*(1), 169–199. https://doi.org/10.3758/s13421-025-01744-7
 
 Reimer, J. F., Diaz, D. M., Bhatt, V. A., Martinez, J., Jin, J. K., & Rosales, K. P. (in press). Self-supervised temporal convolutional network modeling of eye gaze reveals implementation strategies in proactive cognitive control. In *Proceedings of the IEEE International Conference on Cognitive Machine Intelligence (CogMI)*. IEEE.
